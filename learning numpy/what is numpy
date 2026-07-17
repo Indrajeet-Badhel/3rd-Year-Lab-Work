@@ -1,0 +1,13 @@
+what is numpy ?
+ numpy is the fundamental package for the scientific computing in python 
+ numpy is a python libraray that provide a multidimensional array object, various derived object
+what is array?
+an array is a grid of value and it contains information object the raw data how to locate and interpret an element
+there are  
+ 1d 2d 3d dimesional array ..
+
+array and list are very different 
+array usesless memory and are faster to interpret 
+
+list=[1,2,3,4,5]
+array=[1 2 3 4 5]// array are not comma seperated

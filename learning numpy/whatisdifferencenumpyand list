@@ -1,0 +1,15 @@
+list store=[1,2,"hello", "12hello"]
+numpy array=[1 2 3]// only one type of variable 
+you have to importnumpy
+but ist are inbuit support
+numpy act as a matrix so  all matrix opperations could be performed
+
+modification capabilites is slow in numpy compare to list 
+numpy array consume less memory 
+fast as compare to python list 
+
+convenient to use
+funt()-> to see how much time it take for that line to excecute 
+%timeit
+funt()-> to see how much time it took impelement the complete function 
+%% timeit
